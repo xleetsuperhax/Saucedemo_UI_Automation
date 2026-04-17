@@ -1,4 +1,4 @@
-# Design
+# The site and my plan going into the exercise
 The saucedemo-site is a simulation of a small web-store. You can add items to a cart and go through a small mock-checkout process. There are multiple profiles that you can log into the store from and it will modify the site in some ways, thus producing different results from any tests you might create.
 
 For this excericse, I wanted to focus on key features and ensure that flows critical for the business are verified. Specifically, I focused on :
@@ -7,11 +7,11 @@ For this excericse, I wanted to focus on key features and ensure that flows crit
 - Verification of social media links 
 - Login flow, since verifying it is a critical part of the overall user journey
 
-**Note:** I wanted to divide tests based on the view, so there are two test files, one for login and one for the actual page.
+**Note:** I wanted to divide tests based on the view, so there are two test files, one for login and one for the actual page. (readme takes this into account)
 
 
 # Test design
-Below I will list the tests I decided to implement and a small reasoning of what they do and why they were included. For each test there will be a what and a why-section discussing the choices I made.
+Below I will list the tests I decided to implement and a small reasoning of what they do and why they were included. For each test there will be a **what** and a **why**-section discussing the choices I made.
 ## Inside tests/login.robot
 1. Login (Positive)
 
