@@ -1,0 +1,30 @@
+# Robot Framework outputs
+output.xml
+log.html
+report.html
+debug.log
+*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Browser library (Playwright binaries)
+.browser/
+
+# Node (if using Playwright/Browser lib)
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Secrets / config overrides
+*.env
+local_variables.py
